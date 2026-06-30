@@ -1,0 +1,3 @@
+## Dense Rank SQL
+
+SELECT DENSE_RANK() OVER(ORDER BY salary DESC)
